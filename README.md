@@ -1,6 +1,6 @@
 # WatchTower IMS
 
-> Production-grade Incident Management System that monitors distributed infrastructure and manages the full incident lifecycle — from signal ingestion to root cause analysis.
+> Production-grade Incident Management System(IMS) that monitors distributed infrastructure and manages the full incident lifecycle — from signal ingestion to root cause analysis.
 
 ----
 
